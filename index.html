@@ -272,9 +272,12 @@
   .form-note{font-size:0.78rem;color:var(--muted);margin-top:2px;}
 
   footer{padding:36px 0;border-top:1px solid var(--rule);}
-  footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;}
   footer .brand{font-size:0.98rem;}
+  footer .foot-right{display:flex;align-items:center;gap:16px;}
   footer p{font-size:0.8rem;color:var(--muted);}
+  footer .ig-link{font-size:0.82rem;color:var(--rose-dark);text-decoration:none;font-weight:500;border-bottom:1px solid transparent;transition:border-color .2s;}
+  footer .ig-link:hover{border-color:var(--rose-dark);}
 
   @media (prefers-reduced-motion: reduce){ *{transition:none !important;animation:none !important;} .reveal{opacity:1;transform:none;} }
 </style>
@@ -574,7 +577,10 @@
 <footer>
   <div class="wrap">
     <div class="brand"><span class="mark"></span>Webs de Reservas</div>
-    <p>Hecho a medida, sin plantillas genéricas</p>
+    <div class="foot-right">
+      <p>Reservas mientras tú trabajas.</p>
+      <a class="ig-link" href="https://www.instagram.com/nailglam.estefania" target="_blank" rel="noopener">@nailglam.estefania</a>
+    </div>
   </div>
 </footer>
 
